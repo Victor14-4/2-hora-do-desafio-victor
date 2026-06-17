@@ -1,0 +1,18 @@
+hora do desafio condicionais.
+
+# Número secreto escolhido
+numero_secreto = 7
+
+# Loop de até 5 tentativas
+for tentativa in range(1, 6):
+    palpite = int(input(f"Tentativa {tentativa}/5 - Digite seu palpite: "))
+
+    if palpite == numero_secreto:
+        print("Parabéns")
+        break
+    elif palpite > numero_secreto:
+        print("O número secreto é menor.")
+    else:
+        print("O número secreto é maior.")
+else:
+    print(f"Você perdeu! O número correto era {numero_secreto}.")
